@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0d12">
+
+  <title>Game Gallery | Lavesh Gupta</title>
+  <meta name="description" content="Explore independent browser games and interactive experiences developed by Lavesh Gupta.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/games.css">
+  <script src="../js/games.js" defer></script>
+</head>
+
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <!-- Navigation -->
+  <header class="game-header">
+    <a href="../index.html" class="brand">
+      LAVESH<span>.</span><small>GAMES</small>
+    </a>
+
+    <nav class="desktop-nav">
+      <a href="../index.html">Portfolio</a>
+      <a href="#featured">Featured</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <a href="../index.html" class="back-link">
+      ← Back to Portfolio
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle"
+      aria-label="Toggle navigation" aria-expanded="false">
+      ☰
+    </button>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav">
+    <a href="../index.html">Portfolio</a>
+    <a href="#featured">Featured Game</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="gallery-hero container">
+
+      <div class="hero-content reveal">
+
+        <div class="hero-label">
+          <span class="status-dot"></span>
+          INDEPENDENT GAME DEVELOPMENT
+        </div>
+
+        <p class="hero-overline">WELCOME TO MY GAME STUDIO</p>
+
+        <h1>
+          Worlds built from
+          <span class="gradient-text">imagination.</span>
+        </h1>
+
+        <p class="hero-description">
+          Not just games. A collection of ideas, experiments
+          and interactive experiences brought to life through code.
+        </p>
+
+        <a href="#featured" class="hero-link">
+          DISCOVER THE FEATURED GAME <span>↓</span>
+        </a>
+
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="hero-art-circle circle-one"></div>
+        <div class="hero-art-circle circle-two"></div>
+
+        <div class="hero-art-center">
+          <span class="hero-symbol">✳</span>
+          <span>PLAY BEYOND LIMITS</span>
+        </div>
+
+        <span class="hero-coordinate coordinate-one">CREATIVITY / 001</span>
+        <span class="hero-coordinate coordinate-two">EST. 2026</span>
+      </div>
+
+      <div class="hero-bottom">
+        <span>01 / EXPLORE</span>
+        <span>INDEPENDENT DIGITAL WORLDS</span>
+        <span>SCROLL TO DISCOVER ↓</span>
+      </div>
+
+    </section>
+
+    <!-- Featured Game -->
+    <section class="featured-section container" id="featured">
+
+      <div class="section-heading reveal">
+        <div>
+          <span class="eyebrow">01 — THE SPOTLIGHT</span>
+          <h2>Featured <span class="gradient-text">creation.</span></h2>
+        </div>
+
+        <span class="section-index">FEATURED RELEASE / 001</span>
+      </div>
+
+      <article class="featured-card reveal">
+
+        <div class="featured-image">
+
+          <img
+            src="../assets/images/games/moth-swing-hero.jpg"
+            alt="Moth Swing promotional artwork"
+            onerror="this.style.display='none'"
+          >
+
+          <div class="image-overlay"></div>
+
+          <span class="image-tag">GAME 001</span>
+
+          <span class="image-caption">AN INDEPENDENT CREATION</span>
+
+        </div>
+
+        <div class="featured-content">
+
+          <div class="game-meta">
+            <span class="published-badge">
+              <span class="status-dot"></span>
+              PUBLISHED
+            </span>
+            <span>HTML5</span>
+            <span>WEB GAME</span>
+          </div>
+
+          <p class="game-overline">THE FIRST RELEASE</p>
+
+          <h3>Moth Swing<span>.</span></h3>
+
+          <p class="game-description">
+            An independently developed browser game exploring
+            interactive gameplay, movement and creative web-based
+            game development.
+          </p>
+
+          <div class="game-details">
+
+            <div>
+              <span class="detail-label">DEVELOPER</span>
+              <strong>Lavesh Gupta</strong>
+            </div>
+
+            <div>
+              <span class="detail-label">PLATFORM</span>
+              <strong>Web Browser</strong>
+            </div>
+
+            <div>
+              <span class="detail-label">PUBLISHED ON</span>
+              <strong>itch.io</strong>
+            </div>
+
+          </div>
+
+          <div class="game-actions">
+
+            <a
+              href="../games/moth-swing/index.html"
+              class="play-button"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>▶</span> Play Game
+            </a>
+
+            <a
+              href="https://lavesh-d.itch.io/moth-swing"
+              class="itch-button"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Play on itch.io ↗
+            </a>
+
+          </div>
+
+          <p class="publication-note">
+            Independently developed and published on itch.io.
+          </p>
+
+        </div>
+
+      </article>
+
+    </section>
+
+    <!-- Studio Philosophy -->
+    <section class="studio-section container" id="about">
+
+      <div class="studio-heading reveal">
+        <span class="eyebrow">02 — BEHIND THE CONTROLLER</span>
+
+        <h2>
+          Built with curiosity.
+          <span class="gradient-text">Powered by code.</span>
+        </h2>
+
+        <p>
+          Every game begins with an idea. This is where I experiment,
+          learn new technologies and transform imagination into
+          interactive experiences.
+        </p>
+      </div>
+
+      <div class="studio-grid">
+
+        <article class="studio-card reveal">
+          <span class="studio-number">01</span>
+          <span class="studio-icon">✳</span>
+          <h3>Experiment</h3>
+          <p>
+            Exploring mechanics, gameplay concepts and creative ideas.
+          </p>
+        </article>
+
+        <article class="studio-card reveal">
+          <span class="studio-number">02</span>
+          <span class="studio-icon">⌘</span>
+          <h3>Develop</h3>
+          <p>
+            Turning concepts into working experiences through code.
+          </p>
+        </article>
+
+        <article class="studio-card reveal">
+          <span class="studio-number">03</span>
+          <span class="studio-icon">↗</span>
+          <h3>Publish</h3>
+          <p>
+            Sharing creations and learning from the people who play them.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- Closing -->
+    <section class="closing-section container reveal">
+
+      <span class="eyebrow">THE JOURNEY CONTINUES</span>
+
+      <h2>
+        One idea at a time.
+        <span class="gradient-text">One world at a time.</span>
+      </h2>
+
+      <p>
+        More experiments. More creations. More worlds to explore.
+      </p>
+
+      <a href="../index.html" class="button button-secondary">
+        Return to Portfolio ↗
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="game-footer">
+    <div class="container footer-inner">
+
+      <a href="../index.html" class="brand">
+        LAVESH<span>.</span>
+      </a>
+
+      <p>Designed and developed by Lavesh Gupta.</p>
+
+      <span>© <span id="current-year"></span></span>
+
+    </div>
+  </footer>
+
+</body>
+</html>
