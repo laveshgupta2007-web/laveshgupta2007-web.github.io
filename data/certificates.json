@@ -1,0 +1,25 @@
+
+[
+  {
+    "id": 1,
+    "title": "Data Science",
+    "issuer": "Replace with issuing organization",
+    "date": "Replace with completion date",
+    "category": "Data Science",
+    "description": "A certificate documenting learning and development in data science.",
+    "file": "../assets/certificates/DataScience.pdf",
+    "symbol": "✧",
+    "glow": "rgba(193, 151, 91, 0.24)"
+  },
+  {
+    "id": 2,
+    "title": "Fueling Data Intelligence in Modern DataOps",
+    "issuer": "FutureSkills Prime · Nasscom",
+    "date": "20 December 2026",
+    "category": "Data Science",
+    "description": "Gold Category certification with a 96% assessment score, aligned with IT-ITeS Sector Skills Council competency standards.",
+    "file": "../assets/certificates/Modern-DataOps.pdf",
+    "symbol": "✦",
+    "glow": "rgba(193, 151, 91, 0.30)"
+  }
+]

@@ -1,0 +1,107 @@
+
+@media (max-width: 1000px) {
+  .nav-links { gap: 14px; }
+  .nav-link { font-size: 11px; }
+  .hero { gap: 25px; }
+  .hero h1 { letter-spacing: -4px; }
+}
+
+@media (max-width: 760px) {
+  .container { width: min(100% - 32px, 600px); }
+  .section { padding-block: 75px; }
+
+  .navbar { min-height: 70px; }
+  .nav-cta { display: none; }
+
+  .menu-toggle {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    border-radius: 50%;
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    width: 17px;
+    height: 2px;
+    background: var(--text);
+    transition: transform .25s ease;
+  }
+
+  .menu-toggle.open span:first-child {
+    transform: translateY(4px) rotate(45deg);
+  }
+
+  .menu-toggle.open span:last-child {
+    transform: translateY(-4px) rotate(-45deg);
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 16px;
+    right: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 10px 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: .25s ease;
+  }
+
+  .nav-links.open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .nav-link {
+    padding: 13px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+  }
+
+  .nav-link:last-child { border: 0; }
+
+  .hero {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    padding-top: 75px;
+    padding-bottom: 90px;
+  }
+
+  .hero-content { order: 1; }
+  .hero-visual { order: 0; width: min(100%, 380px); margin-inline: auto; }
+  .hero h1 { font-size: clamp(65px,15vw,90px); }
+  .scroll-indicator { bottom: 20px; }
+
+  .about-grid, .game-feature { grid-template-columns: 1fr; }
+  .card-grid, .achievement-grid, .interest-grid { grid-template-columns: 1fr; }
+
+  .game-preview { min-height: 260px; }
+  .game-details { padding: 30px; }
+
+  .footer { flex-direction: column; align-items: flex-start; }
+  .contact-panel { padding: 65px 20px; }
+}
+
+@media (max-width: 420px) {
+  .hero-buttons { flex-direction: column; align-items: stretch; }
+  .hero-socials { gap: 17px; }
+  .hero-socials a { font-size: 10px; }
+  .about-main, .about-side, .technology-panel { padding: 24px; }
+  .section-heading h2 { font-size: 38px; }
+}
