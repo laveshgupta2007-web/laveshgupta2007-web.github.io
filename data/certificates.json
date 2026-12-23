@@ -22,4 +22,71 @@
     "symbol": "✦",
     "glow": "rgba(193, 151, 91, 0.30)"
   }
-]
+
+,
+{
+  "id": 3,
+  "title": "Entrepreneurial Mindset: Build, Grow, & Lead Your Own Venture",
+  "issuer": "Chandigarh University",
+  "date": "15 October 2026",
+  "category": "Coursera",
+  "description": "An online course covering the entrepreneurial mindset, building ventures, growth and leadership.",
+  "file": "../assets/certificates/Entrepreneurial-Mindset.pdf",
+  "symbol": "✦",
+  "glow": "rgba(193, 151, 91, 0.30)"
+},
+{
+  "id": 4,
+  "title": "Critical Enquiry and Research Methodology",
+  "issuer": "Chandigarh University",
+  "date": "15 October 2026",
+  "category": "Coursera",
+  "description": "Course focused on critical enquiry and research methodology.",
+  "file": "../assets/certificates/Critical-Enquiry.pdf",
+  "symbol": "◇",
+  "glow": "rgba(110, 150, 220, 0.28)"
+},
+{
+  "id": 5,
+  "title": "Mathematical Foundations and Quantum Mechanics Essentials",
+  "issuer": "Packt",
+  "date": "10 October 2026",
+  "category": "Coursera",
+  "description": "Course exploring mathematical foundations and essential concepts of quantum mechanics.",
+  "file": "../assets/certificates/Mathematical-Quantum.pdf",
+  "symbol": "∑",
+  "glow": "rgba(120, 170, 210, 0.28)"
+},
+{
+  "id": 6,
+  "title": "How to Write and Publish a Scientific Paper",
+  "issuer": "École Polytechnique",
+  "date": "17 February 2026",
+  "category": "Coursera",
+  "description": "Project-centered course on scientific paper writing and publication.",
+  "file": "../assets/certificates/Scientific-Paper.pdf",
+  "symbol": "✧",
+  "glow": "rgba(180, 140, 220, 0.28)"
+},
+{
+  "id": 7,
+  "title": "Java Programming: Solving Problems with Software",
+  "issuer": "Duke University",
+  "date": "30 December 2025",
+  "category": "Coursera",
+  "description": "Java programming course completed with honors, focused on solving problems through software.",
+  "file": "../assets/certificates/Java-Programming.pdf",
+  "symbol": "⌘",
+  "glow": "rgba(220, 160, 90, 0.30)"
+},
+{
+  "id": 8,
+  "title": "Programming Foundations with JavaScript, HTML and CSS",
+  "issuer": "Duke University",
+  "date": "29 September 2025",
+  "category": "Coursera",
+  "description": "Foundational programming course covering JavaScript, HTML and CSS.",
+  "file": "../assets/certificates/Programming-Foundations.pdf",
+  "symbol": "⌘",
+  "glow": "rgba(100, 180, 160, 0.28)"
+}]
