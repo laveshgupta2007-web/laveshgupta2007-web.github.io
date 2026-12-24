@@ -766,3 +766,37 @@ a {
     transition: none;
   }
 }
+
+/* Journey cards - consistent borders for all four items */
+
+.journey-grid {
+  border: none;
+  gap: 15px;
+}
+
+.journey-item,
+.journey-item:last-child,
+.journey-item:nth-child(2) {
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--surface);
+  padding: 30px 22px;
+}
+
+.journey-item:hover {
+  border-color: rgba(216, 170, 98, 0.5);
+  transition: border-color 0.3s ease;
+}
+
+/* Responsive layout */
+@media (max-width: 1000px) {
+  .journey-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 420px) {
+  .journey-grid {
+    grid-template-columns: 1fr;
+  }
+}
